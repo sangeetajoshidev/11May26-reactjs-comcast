@@ -1,5 +1,7 @@
 import './App.css'
 import CounterComp from './ctr-comp'
+import TitleChangeComp from './titleChange'
+import UseEffectCleanup from './useEffectcleanUp'
 
 function App() {
  
@@ -8,6 +10,9 @@ function App() {
           <div>
           <h3>State hook demo</h3>
           <CounterComp />
+          <TitleChangeComp />
+          <UseEffectCleanup />
+          <cleanUpDemo />
           </div>
   )
 }
